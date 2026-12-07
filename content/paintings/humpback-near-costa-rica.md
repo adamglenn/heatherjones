@@ -6,6 +6,7 @@ featured_image: /img/humpback-near-costa-rica.jpg
 collections:
   - Available Works
 medium: Oil on Panel
+framing: Framed in silver frame
 height: 24
 width: 18
 price: 800
