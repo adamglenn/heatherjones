@@ -6,6 +6,7 @@ featured_image: /img/hills-sunset.jpg
 featured_image_alt: ""
 collections:
   - sunrises-and-sunsets
+  - Available Works
 height: 30
 width: 40
 private: true
