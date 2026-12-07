@@ -11,9 +11,24 @@ pageRef = '/'
 weight = 10
 
 [[menus.main]]
-name = 'Collections'
-pageRef = '/collections'
+name = 'Available Works'
+pageRef = '/collections/available-works'
 weight = 20
+
+[[menus.main]]
+name = 'Sold Works'
+pageRef = '/collections/sold-works'
+weight = 30
+
+[[menus.main]]
+name = 'Private Collections'
+pageRef = '/collections/private-collections'
+weight = 40
+
+[[menus.main]]
+name = 'Commissioned Works'
+pageRef = '/collections/commissioned-works'
+weight = 40
 
 [[menus.main]]
 name = 'About Heather'
