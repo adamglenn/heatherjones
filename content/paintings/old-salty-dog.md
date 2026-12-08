@@ -6,4 +6,5 @@ featured_image: /img/old-salty-dog.jpg
 height: 11
 width: 14
 price: 500
+sold: true
 ---
