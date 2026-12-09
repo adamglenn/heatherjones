@@ -9,5 +9,4 @@ collections:
 height: 24
 width: 20
 price: 850
-published: true
 ---
