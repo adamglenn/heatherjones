@@ -9,6 +9,6 @@ collections:
 framing: Framed in Silver Frame
 height: 30
 width: 24
-private: true
+private: false
 price: 0
 ---
